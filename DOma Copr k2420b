@@ -1,0 +1,5 @@
+[default]
+aws_access_key_id = AKIAVW5AZXGDP3ZH6I2K
+aws_secret_access_key = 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
+output = json
+region = us-east-2
